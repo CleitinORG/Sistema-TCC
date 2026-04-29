@@ -1,58 +1,95 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# 🎓 Sistema de Gerenciamento de TCC
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+Sistema web desenvolvido para gerenciamento de Trabalhos de Conclusão de Curso (TCC), permitindo o controle de alunos, bancas e trabalhos acadêmicos.
 
-## About Laravel
+## 📌 Sobre o projeto
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+O sistema tem como objetivo organizar e facilitar o processo de gerenciamento de TCCs em instituições de ensino, centralizando informações e melhorando o acompanhamento dos trabalhos.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## 🚀 Funcionalidades
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+* Cadastro de TCCs
+* Cadastro de bancas avaliadoras
+* Listagem e visualização de trabalhos
+* Geração de PDF dos TCCs
+* Sistema de login e controle de sessão
+* Interface web intuitiva
 
-## Learning Laravel
+## 🛠 Tecnologias utilizadas
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+* PHP (Laravel)
+* SQLite / MySQL
+* Bootstrap
+* HTML/CSS
+* Blade (template engine do Laravel)
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## 🗄 Estrutura do sistema
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+### Entidades principais:
 
-## Agentic Development
+* **Usuário**: autenticação e acesso ao sistema
+* **TCC**: título, descrição, autor
+* **Banca**: avaliadores do trabalho
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+## 📷 Demonstração
 
-```bash
-composer require laravel/boost --dev
+*(adicione prints aqui — tela de login, listagem e criação de TCC)*
 
-php artisan boost:install
+## ▶️ Como executar o projeto
+
+1. Clone o repositório:
+
+```bash id="r1pzxf"
+git clone https://github.com/seu-usuario/sistema-tcc-laravel.git
 ```
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+2. Acesse a pasta do projeto:
 
-## Contributing
+```bash id="2bks86"
+cd sistema-tcc-laravel
+```
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+3. Instale as dependências:
 
-## Code of Conduct
+```bash id="q6kw8p"
+composer install
+```
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+4. Configure o ambiente:
 
-## Security Vulnerabilities
+* Copie o arquivo `.env.example` para `.env`
+* Configure o banco de dados (SQLite ou MySQL)
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+5. Gere a chave da aplicação:
 
-## License
+```bash id="3xrm59"
+php artisan key:generate
+```
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+6. Execute as migrations:
+
+```bash id="o9r3ym"
+php artisan migrate
+```
+
+7. Inicie o servidor:
+
+```bash id="6u3i5q"
+php artisan serve
+```
+
+8. Acesse no navegador:
+
+```bash id="0drnjs"
+http://localhost:8000
+```
+
+## 🎯 Objetivo
+
+Projeto desenvolvido com fins acadêmicos para prática de desenvolvimento web utilizando Laravel e organização de sistemas reais.
+
+## 👨‍💻 Autor
+
+Claitom Rodrigues
+🎓 Estudante de Análise e Desenvolvimento de Sistemas
+💻 Técnico em Manutenção e Suporte em Informática
