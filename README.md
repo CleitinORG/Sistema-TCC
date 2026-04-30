@@ -1,4 +1,8 @@
-# 🎓 DarkFlow TCC
+# 🎓 DarkFlow TCC 
+
+![Laravel](https://img.shields.io/badge/Laravel-Framework-red)
+![PHP](https://img.shields.io/badge/PHP-Backend-blue)
+![FullStack](https://img.shields.io/badge/FullStack-Project-green)
 
 Sistema web desenvolvido em Laravel para gerenciamento de Trabalhos de Conclusão de Curso, com cadastro de TCCs, bancas avaliadoras, autenticação de usuários e geração de PDF.
 
