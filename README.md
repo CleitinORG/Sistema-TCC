@@ -4,27 +4,40 @@ Sistema web desenvolvido em Laravel para gerenciamento de Trabalhos de Conclusã
 
 ---
 
+## 🧠 Projeto Full Stack
+
+Este sistema foi desenvolvido aplicando conceitos de desenvolvimento full stack, integrando frontend responsivo com backend estruturado em Laravel e banco de dados relacional.
+
+---
+
 ## 📸 Demonstração do sistema
 
-### 🏠 Tela inicial
+### 🏠 Tela inicial  
+Página inicial do sistema com acesso rápido às funcionalidades principais.  
 ![Tela inicial](imagens/home.png)
 
-### 🔐 Login
+### 🔐 Login  
+Sistema de autenticação de usuários com validação de credenciais.  
 ![Login](imagens/login.png)
 
-### 🧾 Cadastro de conta
+### 🧾 Cadastro de conta  
+Criação de novos usuários para acesso ao sistema.  
 ![Criar conta](imagens/criar-conta.png)
 
-### 📚 Lista de TCCs
+### 📚 Lista de TCCs  
+Visualização dos trabalhos cadastrados no sistema.  
 ![Lista de TCCs](imagens/tcc.png)
 
-### ➕ Cadastro de TCC
+### ➕ Cadastro de TCC  
+Formulário para inserção de novos trabalhos acadêmicos.  
 ![Cadastrar TCC](imagens/cadastrar-tcc.png)
 
-### 👩‍🏫 Lista de Bancas
+### 👩‍🏫 Lista de Bancas  
+Listagem das bancas avaliadoras cadastradas.  
 ![Lista de Bancas](imagens/banca.png)
 
-### ➕ Cadastro de Banca
+### ➕ Cadastro de Banca  
+Cadastro de novas bancas avaliadoras.  
 ![Nova Banca](imagens/nova-banca.png)
 
 ---
@@ -33,7 +46,7 @@ Sistema web desenvolvido em Laravel para gerenciamento de Trabalhos de Conclusã
 
 O **DarkFlow TCC** tem como objetivo facilitar o controle e a organização de Trabalhos de Conclusão de Curso em ambiente acadêmico.
 
-A aplicação permite cadastrar trabalhos, registrar bancas avaliadoras, visualizar informações cadastradas e gerar documentos em PDF, centralizando o gerenciamento em uma interface simples, escura e intuitiva.
+A aplicação permite cadastrar trabalhos, registrar bancas avaliadoras, visualizar informações cadastradas e gerar documentos em PDF, centralizando o gerenciamento em uma interface moderna no padrão dark, focada em usabilidade e organização de informações.
 
 ---
 
@@ -68,6 +81,16 @@ A aplicação permite cadastrar trabalhos, registrar bancas avaliadoras, visuali
 - **Usuário:** responsável pelo acesso ao sistema
 - **TCC:** armazena dados do trabalho acadêmico
 - **Banca:** registra os avaliadores relacionados aos TCCs
+
+---
+
+## ⚙️ Destaques técnicos
+
+- Sistema de autenticação com hash de senha (bcrypt)
+- CRUD completo de TCCs e bancas
+- Geração de PDF dos trabalhos
+- Controle de sessão de usuários
+- Integração com banco de dados SQLite/MySQL
 
 ---
 
